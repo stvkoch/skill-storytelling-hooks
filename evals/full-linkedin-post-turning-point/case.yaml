@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: full-linkedin-post-turning-point
+expected_outcome: |
+  A finished, ready-to-post LinkedIn post built on a Turning Point hook, where the 1:1 question is the most detailed scene, using only the user's facts (2 years, resignation letter drafted, the manager's question, 45 min to under 10, team of 6) with any extra texture in brackets, ending on one lesson or question for engineering managers.
