@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: newsletter-mistake-subject
+expected_outcome: |
+  Email-shaped hooks (subject line + preview text + opening line) built on Mistake/Lesson templates, using the 4 months and 3% figures, without giving away the payoff in the subject line.

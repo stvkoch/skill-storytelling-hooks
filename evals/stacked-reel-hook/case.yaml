@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stacked-reel-hook
+expected_outcome: |
+  Short-video hook options returned as a stack: first frame, spoken line, and on-screen text. Each channel adds a different fact. No invented user count or result. The first frame is something the user can film from the checklist and laptop they mentioned.
