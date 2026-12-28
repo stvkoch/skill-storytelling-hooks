@@ -28,7 +28,7 @@ Install that folder as its own skill, for example `.cursor/skills/algorithm-dist
 
 Reviews a draft or a batch of posts against the same distribution mechanics. It names the starved signal, flags habits that draw mutes or fast scroll-past, and rewrites the weakest openings.
 
-Install `commands/audit-content.md` where the agent loads commands, for example `.cursor/commands/audit-content.md`.
+Install `commands/audit-content.md` where the agent loads commands, for example `.cursor/commands/audit-content.md`. Install the `algorithm-distribution` skill in the same setup. The command reads `references/mechanics.md` and `references/audit-rubric.md` from that skill's folder, so the command alone is not enough.
 
 ## Sources
 

@@ -5,9 +5,13 @@ description: Audit a draft or recent posts against feed distribution mechanics, 
 
 # Audit content
 
-Audit the user's content against the distribution mechanics in `skills/algorithm-distribution/references/mechanics.md`, using the procedure in `skills/algorithm-distribution/references/audit-rubric.md`.
+Audit the user's content against the distribution mechanics and the audit rubric that ship with the `algorithm-distribution` skill.
 
-Read both files before scoring.
+Read both files before scoring. Find them from the skill, not from a fixed repo path:
+
+1. Locate the installed `algorithm-distribution` skill. Its `SKILL.md` sits in the skill folder. The files are `references/mechanics.md` and `references/audit-rubric.md` inside that same folder.
+2. If the skill is not installed, look for those two files next to a `SKILL.md` whose frontmatter `name` is `algorithm-distribution`. Common places are `.cursor/skills/algorithm-distribution/`, `.claude/skills/algorithm-distribution/`, `.agents/skills/algorithm-distribution/`, and `skills/algorithm-distribution/` in this repository.
+3. If the files are still missing, stop and say the `algorithm-distribution` skill has to be installed with its `references/` folder. Do not audit from memory.
 
 ## What to audit
 
