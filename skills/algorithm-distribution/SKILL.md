@@ -7,7 +7,7 @@ description: Write posts, carousels, threads, and video scripts optimized for re
 
 Write a finished piece that can clear a feed's early test and keep travelling: clear in the first frame, worth saving or quoting, safe from cheap-bait penalties, and readable outside the core niche.
 
-The ranking model is in `references/mechanics.md`. Read it before writing. The audit rubric in `references/audit-rubric.md` is the check to run on the draft before sending it.
+The ranking model is in `references/mechanics.md`, in this skill's folder. Read it before writing. The audit rubric in `references/audit-rubric.md`, also in this skill's folder, is the check to run on the draft before sending it. The `audit-content` command reads these same two files from this folder.
 
 ## Workflow
 
